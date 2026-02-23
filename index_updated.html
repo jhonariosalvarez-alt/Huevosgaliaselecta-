@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Huevos Galia Selecta - Distribuidor Profesional en Cartago</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Video Section -->
+    <div id="videoSection" style="display: none; width: 100%; max-width: 800px; margin: 0 auto; padding: 20px;">
+        <div id="videoContainer" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+            <iframe id="videoFrame" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none;" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <!-- Ventana Emergente de Bienvenida -->
+    <div class="welcome-overlay" id="welcomeOverlay">
+        <div class="welcome-modal">
+            <button class="welcome-close" id="welcomeClose">&times;</button>
+            <div class="welcome-icons">
+                <i class="fas fa-seedling chicken-icon"></i>
+                <i class="fas fa-truck delivery-icon"></i>
+            </div>
+            <h2>¡Bienvenido a!</h2>
+            <h1>Huevos Galia Selecta</h1>
+            <p>Los huevos más frescos de Cartago, Valle del Cauca</p>
+            <p class="welcome-tagline">Frescura garantizada en cada entrega</p>
+            <a href="https://wa.me/573000000000?text=Hola,%20quiero%20hacer%20un%20pedido" class="welcome-btn" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-whatsapp"></i>
+                Hacer Pedido
+            </a>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-egg"></i>
+                <span>Huevos Galia Selecta</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#mayoristas">Mayoristas</a></li>
+                <li><a href="#cobertura">Cobertura</a></li>
+            </ul>
+            <a href="https://wa.me/573000000000?text=Hola,%20quiero%20hacer%20un%20pedido%20de%20huevos" class="btn-whatsapp-nav" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+        <div class="hero" id="inicio" style="background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?w=1920') center/cover no-repeat;">
+            <div class="hero-content">
+                <h1 class="hero-title">Huevos Frescos de Calidad Superior</h1>
+                <p class="hero-subtitle">Distribuidor líder en Cartago, Valle del Cauca. Frescura garantizada en cada entrega</p>
+                <a href="https://wa.me/573000000000?text=Hola,%20quiero%20hacer%20un%20pedido%20de%20huevos" class="btn-primary btn-large" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-whatsapp"></i>
+                    Hacer Pedido
+                </a>
+            </div>
+            <div class="hero-decoration">
+                <i class="fas fa-egg egg-icon egg-1"></i>
+                <i class="fas fa-egg egg-icon egg-2"></i>
+                <i class="fas fa-egg egg-icon egg-3"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sección Quiénes Somos -->
+    <section class="section about" id="nosotros">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Nuestra Empresa</span>
+                <h2 class="section-title">¿Quiénes Somos?</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Somos <strong>Huevos Galia Selecta</strong>, una empresa dedicada a la distribución de huevos frescos de la más alta calidad en Cartago y el Valle del Cauca. Con años de experiencia en el mercado, nos hemos consolidado como el proveedor preferido de hogares, restaurantes y comercios de la región.</p>
+                    <p>Nuestro compromiso inquebrantable es llevar a tu mesa productos frescos, nutritivos y de excelente calidad. Trabajamos directamente con productores locales garantiza que cada huevo cumpla con los más altos estándares de frescura y calidad.</p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Calidad Garantizada</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Frescura en Cada Entrega</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Cumplimiento Total</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-card">
+                        <i class="fas fa-egg"></i>
+                        <h3>Más de 5 Años</h3>
+                        <p>de experiencia en el mercado</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Productos -->
+    <section class="section products" id="productos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Catálogo</span>
+                <h2 class="section-title">Nuestros Productos</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-egg"></i>
+                    </div>
+                    <h3>Cubeta x30</h3>
+                    <p class="product-description">Cubeta completa de 30 huevos frescos, ideal para hogares grandes</p>
+                    <div class="product-price">
+                        <span class="price-label">Desde</span>
+                        <span class="price-value">$18.000</span>
+                    </div>
+                    <a href="https://wa.me/573000000000?text=Hola,%20quiero%20pedir%201%20cubeta%20de%2030%20huevos" class="btn-product" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-whatsapp"></i>
+                        Pedir Ahora
+                    </a>
+                </div>
+                <div class="product-card featured">
+                    <div class="product-badge">Más Vendido</div>
+                    <div class="product-icon">
+                        <i class="fas fa-egg"></i>
+                    </div>
+                    <h3>5 Cubetas</h3>
+                    <p class="product-description">Pack Familiar - Perfecto para familias que consumen huevos regularmente</p>
+                    <div class="product-price">
+                        <span class="price-label">Desde</span>
+                        <span class="price-value">$85.000</span>
+                    </div>
+                    <a href="https://wa.me/573000000000?text=Hola,%20quiero%20pedir%205%20cubetas%20de%20huevos" class="btn-product" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-whatsapp"></i>
+                        Pedir Ahora
+                    </a>
+                </div>
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-egg"></i>
+                    </div>
+                    <h3>10 Cubetas</h3>
+                    <p class="product-description">Pack Negocios - Ideal para restaurantes, cafeterías y comercio</p>
+                    <div class="product-price">
+                        <span class="price-label">Desde</span>
+                        <span class="price-value">$165.000</span>
+                    </div>
+                    <a href="https://wa.me/573000000000?text=Hola,%20quiero%20pedir%2010%20cubetas%20de%20huevos" class="btn-product" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-whatsapp"></i>
+                        Pedir Ahora
+                    </a>
+                </div>
+                <div class="product-card special">
+                    <div class="product-icon">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <h3>Pedido Personalizado</h3>
+                    <p class="product-description">Cantidad a tu medida - Contáctanos para pedidos especiales y mayoristas</p>
+                    <div class="product-price">
+                        <span class="price-label">Precio</span>
+                        <span class="price-value">A consultar</span>
+                    </div>
+                    <a href="https://wa.me/573000000000?text=Hola,%20quiero%20hacer%20un%20pedido%20personalizado%20de%20huevos" class="btn-product" target="_blank" rel="noopener noreferrer">
+                        <i class="fab fa-whatsapp"></i>
+                        Solicitar Cotización
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Mayoristas -->
+    <section class="section wholesalers" id="mayoristas">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Para Negocios</span>
+                <h2 class="section-title">Atención a Mayoristas</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="wholesalers-content">
+                <div class="wholesaler-card">
+                    <div class="wholesaler-icon">
+                        <i class="fas fa-percentage"></i>
+                    </div>
+                    <h3>Beneficios por Volumen</h3>
+                    <p>Descuentos especiales y competitivos para pedidos de grandes cantidades. Mientras más pidas, más ahorras.</p>
+                </div>
+                <div class="wholesaler-card">
+                    <div class="wholesaler-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Entregas Programadas</h3>
+                    <p>Planifica tus pedidos con entregas semanales, quincenales o mensuales según tus necesidades.</p>
+                </div>
+                <div class="wholesaler-card">
+                    <div class="wholesaler-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Atención Prioritaria</h3>
+                    <p>Tu negocio es importante para nosotros. Recibe atención personalizada y soporte dedicado.</p>
+                </div>
+                <div class="wholesaler-card">
+                    <div class="wholesaler-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Condiciones Flexibles</h3>
+                    <p>Facilidades de pago y condiciones comerciales adaptadas a tu modelo de negocio.</p>
+                </div>
+            </div>
+            <div class="wholesalers-cta">
+                <a href="https://wa.me/573000000000?text=Hola,%20me%20interesa%20la%20modalidad%20de%20mayorista" class="btn-primary" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-whatsapp"></i>
+                    Contactar Ventas Mayoristas
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Cobertura -->
+    <section class="section coverage" id="cobertura">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Zona de Servicio</span>
+                <h2 class="section-title">Nuestra Cobertura</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="coverage-content">
+                <div class="coverage-map">
+                    <div class="map-placeholder">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <h3>Cartago y Alrededores</h3>
+                        <p>Entregamos en todo el municipio de Cartago y poblaciones cercanas</p>
+                    </div>
+                </div>
+                <div class="coverage-list">
+                    <div class="coverage-item">
+                        <i class="fas fa-check"></i>
+                        <span>Cartago Centro</span>
+                    </div>
+                    <div class="coverage-item">
+                        <i class="fas fa-check"></i>
+                        <span>Barrios Urbanos</span>
+                    </div>
+                    <div class="coverage-item">
+                        <i class="fas fa-check"></i>
+                        <span>Zona Rural de Cartago</span>
+                    </div>
+                    <div class="coverage-item">
+                        <i class="fas fa-check"></i>
+                        <span>Municipios Cercanos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Testimonios -->
+    <section class="section testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Opiniones</span>
+                <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Excelente calidad de huevos, siempre frescos y con entrega puntual. Llevo más de 2 años comprándole y no me ha defraudado."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>María González</h4>
+                            <span>Cliente Frecuente</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Como dueño de un restaurante, necesito proveedores confiables. Galia Selecta ha sido nuestro proveedor de huevos por años."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Carlos Ramírez</h4>
+                            <span>Restaurante Don Carlos</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"El servicio de mayoristas es excelente. Entregas programadas y siempre cumplen con la calidad acordada. Los recomiendo."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Ana Lucía Murillo</h4>
+                            <span>Café Central</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Formulario de Comentarios -->
+            <div class="comments-form" style="margin-top: 50px; max-width: 600px; margin-left: auto; margin-right: auto;">
+                <h3 style="text-align: center; color: #1B5E20; margin-bottom: 20px;">Deja tu Comentario</h3>
+                <div class="comment-input-group">
+                    <input type="text" id="commentName" placeholder="Tu nombre" style="width: 100%; padding: 12px; border: 2px solid #E0E0E0; border-radius: 8px;">
+                </div>
+                <div class="comment-input-group">
+                    <textarea id="commentText" placeholder="Escribe tu comentario..." style="width: 100%; padding: 12px; border: 2px solid #E0E0E0; border-radius: 8px; min-height: 100px; resize: vertical;"></textarea>
+                </div>
+                <div class="comment-input-group" style="text-align: center;">
+                    <label style="display: block; margin-bottom: 8px; font-weight: 500;">Calificación:</label>
+                    <select id="commentStars" title="Selecciona tu calificación" style="width: 100%; max-width: 250px; padding: 10px; border: 2px solid #E0E0E0; border-radius: 8px;">
+                        <option value="5">⭐⭐⭐⭐⭐ Excelente</option>
+                        <option value="4">⭐⭐⭐⭐ Bueno</option>
+                        <option value="3">⭐⭐⭐ Regular</option>
+                        <option value="2">⭐⭐ Malo</option>
+                        <option value="1">⭐ Muy malo</option>
+                    </select>
+                </div>
+                <button class="comment-submit-btn" id="submitComment" style="display: block; margin: 20px auto 0; background: #25D366; color: white; border: none; padding: 12px 30px; border-radius: 25px; cursor: pointer; font-weight: 600; font-size: 1rem;">
+                    Enviar Comentario
+                </button>
+            </div>
+            
+            <div class="comments-list" id="commentsList" style="margin-top: 40px; max-width: 800px; margin-left: auto; margin-right: auto;">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-egg"></i>
+                        <span>Huevos Galia Selecta</span>
+                    </div>
+                    <p>Distribuidor profesional de huevos frescos en Cartago, Valle del Cauca. Comprometidos con la calidad y la frescura.</p>
+                    <div class="footer-social">
+                        <a href="https://wa.me/573000000000" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+57 300 000 0000</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>contacto@galiaselecta.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Cartago, Valle del Cauca</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Horarios</h4>
+                    <div class="schedule-item">
+                        <span>Lunes - Viernes:</span>
+                        <span>7:00 AM - 6:00 PM</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span>Sábados:</span>
+                        <span>8:00 AM - 2:00 PM</span>
+                    </div>
+                    <div class="schedule-item">
+                        <span>Domingos:</span>
+                        <span>Cerrado</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul class="footer-links">
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#productos">Productos</a></li>
+                        <li><a href="#mayoristas">Mayoristas</a></li>
+                        <li><a href="#cobertura">Cobertura</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Huevos Galia Selecta. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/573000000000?text=Hola,%20quiero%20hacer%20un%20pedido%20de%20huevos" class="float-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Pedir por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Panel de Administración -->
+    <div class="admin-toggle" id="adminToggle">
+        <i class="fas fa-cog"></i> Admin
+    </div>
+
+    <div class="admin-panel" id="adminPanel">
+        <h2><i class="fas fa-cog"></i> Panel de Control</h2>
+        <button class="admin-close" id="adminClose">&times;</button>
+        
+        <div class="admin-section">
+            <h3>Imagen del Hero</h3>
+            <div class="admin-form-group">
+                <label>URL de imagen:</label>
+                <input type="text" id="heroImageUrl" placeholder="https://ejemplo.com/imagen.jpg">
+            </div>
+            <button class="admin-btn" id="saveHeroImage">Guardar Imagen</button>
+        </div>
+
+        <div class="admin-section">
+            <h3>Slider de Imagenes</h3>
+            <p style="font-size: 0.85rem; color: #888; margin-bottom: 10px;">Agrega URLs (una por línea)</p>
+            <div class="admin-form-group">
+                <label>URLs de imagenes:</label>
+                <textarea id="sliderImagesUrls" rows="5" placeholder="https://ejemplo.com/imagen1.jpg"></textarea>
+            </div>
+            <button class="admin-btn" id="saveSliderImages">Activar Slider</button>
+            <p id="sliderStatus" style="font-size: 0.8rem; margin-top: 8px; color: #4CAF50;"></p>
+        </div>
+
+        <div class="admin-section">
+            <h3>Gestión de Comentarios</h3>
+            <p style="font-size: 0.9rem; margin-bottom: 10px;">Los comentarios aparecen en la sección de testimonios.</p>
+        </div>
+
+        <div class="admin-section">
+            <h3>Redes Sociales y Contacto</h3>
+            <div class="admin-form-group">
+                <label>WhatsApp:</label>
+                <input type="text" id="adminWhatsapp" placeholder="573000000000">
+            </div>
+            <div class="admin-form-group">
+                <label>Teléfono:</label>
+                <input type="text" id="adminPhone" placeholder="+57 300 000 0000">
+            </div>
+            <div class="admin-form-group">
+                <label>Email:</label>
+                <input type="text" id="adminEmail" placeholder="correo@ejemplo.com">
+            </div>
+            <div class="admin-form-group">
+                <label>Dirección:</label>
+                <input type="text" id="adminAddress" placeholder="Cartago, Valle del Cauca">
+            </div>
+            <div class="admin-form-group">
+                <label>Facebook:</label>
+                <input type="text" id="adminFacebook" placeholder="https://facebook.com/tupagina">
+            </div>
+            <div class="admin-form-group">
+                <label>Instagram:</label>
+                <input type="text" id="adminInstagram" placeholder="https://instagram.com/tuperfil">
+            </div>
+            <button class="admin-btn" id="saveContactInfo">Guardar Contacto</button>
+            <p id="contactStatus" style="font-size: 0.8rem; margin-top: 8px; color: #4CAF50;"></p>
+        </div>
+
+        <div class="admin-section">
+            <h3>Horarios de Atención</h3>
+            <div class="admin-form-group">
+                <label>Lunes - Viernes:</label>
+                <input type="text" id="adminHoursWeekday" placeholder="7:00 AM - 6:00 PM">
+            </div>
+            <div class="admin-form-group">
+                <label>Sábados:</label>
+                <input type="text" id="adminHoursSaturday" placeholder="8:00 AM - 2:00 PM">
+            </div>
+            <div class="admin-form-group">
+                <label>Domingos:</label>
+                <input type="text" id="adminHoursSunday" placeholder="Cerrado">
+            </div>
+            <button class="admin-btn" id="saveHours">Guardar Horarios</button>
+            <p id="hoursStatus" style="font-size: 0.8rem; margin-top: 8px; color: #4CAF50;"></p>
+        </div>
+
+        <div class="admin-section">
+            <h3><i class="fas fa-palette"></i> Colores de la Página</h3>
+            <div class="admin-form-group">
+                <label>Color principal (verde):</label>
+                <input type="color" id="primaryColor" value="#1B5E20" title="Selecciona el color principal">
+            </div>
+            <div class="admin-form-group">
+                <label>Color secundario (amarillo):</label>
+                <input type="color" id="secondaryColor" value="#FFD54F" title="Selecciona el color secundario">
+            </div>
+            <div class="admin-form-group">
+                <label>Color de botones:</label>
+                <input type="color" id="buttonColor" value="#25D366" title="Selecciona el color de los botones">
+            </div>
+            <button class="admin-btn" id="saveColors">Aplicar Colores</button>
+            <button class="admin-btn" id="resetColors" style="background: #757575; margin-top: 8px;">Restablecer Colores</button>
+            <p id="colorStatus" style="font-size: 0.8rem; margin-top: 8px; color: #4CAF50;"></p>
+        </div>
+
+        <div class="admin-section">
+            <h3><i class="fas fa-tag"></i> Cupones de Descuento</h3>
+            <div class="admin-form-group">
+                <label>Código del cupón:</label>
+                <input type="text" id="couponCode" placeholder="EJEMPLO10" style="text-transform: uppercase;">
+            </div>
+            <div class="admin-form-group">
+                <label>Porcentaje de descuento (%):</label>
+                <input type="number" id="couponDiscount" placeholder="10" min="1" max="100">
+            </div>
+            <div class="admin-form-group">
+                <label>Descripción:</label>
+                <input type="text" id="couponDescription" placeholder="Descuento por temporada">
+            </div>
+            <button class="admin-btn" id="saveCoupon">Crear Cupón</button>
+            <div id="couponsList" style="margin-top: 15px; max-height: 150px; overflow-y: auto;">
+            </div>
+            <p id="couponStatus" style="font-size: 0.8rem; margin-top: 8px; color: #4CAF50;"></p>
+        </div>
+
+        <div class="admin-section">
+            <h3><i class="fas fa-video"></i> Video de la Página</h3>
+            <div class="admin-form-group">
+                <label>URL del Video (YouTube):</label>
+                <input type="text" id="videoUrl" placeholder="https://www.youtube.com/watch?v=..." title="Pega la URL de YouTube">
+            </div>
+            <button class="admin-btn" id="saveVideo">Mostrar Video</button>
+            <button class="admin-btn" id="removeVideo" style="background: #ff5252; margin-top: 8px;">Quitar Video</button>
+            <p id="videoStatus" style="font-size: 0.8rem; margin-top: 8px; color: #4CAF50;"></p>
+        </div>
+    </div>
+
+    <script>
+        // Menú móvil
+        const menuToggle = document.getElementById('menuToggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // Smooth scroll para enlaces
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                    navLinks.classList.remove('active');
+                }
+            });
+        });
+
+        // Animación de elementos al hacer scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.product-card, .wholesaler-card, .testimonial-card, .coverage-item').forEach(el => {
+            observer.observe(el);
+        });
+
+        // PANEL DE ADMINISTRACIÓN
+        const adminToggle = document.getElementById('adminToggle');
+        const adminPanel = document.getElementById('adminPanel');
+        const adminClose = document.getElementById('adminClose');
+
+        adminToggle.addEventListener('click', () => {
+            adminPanel.classList.add('active');
+        });
+
+        adminClose.addEventListener('click', () => {
+            adminPanel.classList.remove('active');
+        });
+
+        // Cambiar imagen del Hero
+        const saveHeroImageBtn = document.getElementById('saveHeroImage');
+        const heroImageUrlInput = document.getElementById('heroImageUrl');
+        const heroSection = document.querySelector('.hero');
+
+        function applyHeroImage(url) {
+            if (heroSection) {
+                heroSection.style.background = `linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('${url}') center/cover no-repeat`;
+            }
+        }
+
+        const savedHeroImage = localStorage.getItem('heroImage');
+        if (savedHeroImage) {
+            applyHeroImage(savedHeroImage);
+            heroImageUrlInput.value = savedHeroImage;
+        }
+
+        saveHeroImageBtn.addEventListener('click', () => {
+            const imageUrl = heroImageUrlInput.value.trim();
+            if (imageUrl) {
+                localStorage.setItem('heroImage', imageUrl);
+                applyHeroImage(imageUrl);
+                alert('Imagen actualizada correctamente!');
+            } else {
+                alert('Por favor ingresa una URL de imagen');
+            }
+        });
+
+        // SISTEMA DE COMENTARIOS
+        const commentsList = document.getElementById('commentsList');
+        const submitCommentBtn = document.getElementById('submitComment');
+        const commentNameInput = document.getElementById('commentName');
+        const commentTextInput = document.getElementById('commentText');
+        const commentStarsSelect = document.getElementById('commentStars');
+
+        function loadComments() {
+            const comments = JSON.parse(localStorage.getItem('comments') || '[]');
+            commentsList.innerHTML = '';
+
+            if (comments.length === 0) {
+                commentsList.innerHTML = '<div class="no-comments">Sé el primero en comentar!</div>';
+                return;
+            }
+
+            comments.forEach((comment, index) => {
+                const commentCard = document.createElement('div');
+                commentCard.className = 'comment-card';
+                commentCard.innerHTML = `
+                    <div class="comment-stars">${'⭐'.repeat(comment.stars)}</div>
+                    <div class="comment-header">
+                        <span class="comment-author">${comment.name}</span>
+                        <span class="comment-date">${comment.date}</span>
+                    </div>
+                    <p class="comment-text">${comment.text}</p>
+                    <button class="comment-delete" onclick="deleteComment(${index})">Eliminar</button>
+                `;
+                commentsList.appendChild(commentCard);
+            });
+        }
+
+        submitCommentBtn.addEventListener('click', () => {
+            const name = commentNameInput.value.trim();
+            const text = commentTextInput.value.trim();
+            const stars = parseInt(commentStarsSelect.value);
+
+            if (name && text) {
+                const comments = JSON.parse(localStorage.getItem('comments') || '[]');
+                const newComment = {
+                    name: name,
+                    text: text,
+                    stars: stars,
+                    date: new Date().toLocaleDateString('es-CO')
+                };
+                comments.push(newComment);
+                localStorage.setItem('comments', JSON.stringify(comments));
+                
+                commentNameInput.value = '';
+                commentTextInput.value = '';
+                commentStarsSelect.value = '5';
+                
+                loadComments();
+                alert('Comentario publicado exitosamente!');
+            } else {
+                alert('Por favor completa todos los campos');
+            }
+        });
+
+        window.deleteComment = function(index) {
+            if (confirm('¿Estás seguro de eliminar este comentario?')) {
+                const comments = JSON.parse(localStorage.getItem('comments') || '[]');
+                comments.splice(index, 1);
+                localStorage.setItem('comments', JSON.stringify(comments));
+                loadComments();
+            }
+        };
+
+        loadComments();
+
+        // SLIDER DE IMAGENES
+        const sliderImagesUrls = document.getElementById('sliderImagesUrls');
+        const saveSliderImagesBtn = document.getElementById('saveSliderImages');
+        const sliderStatus = document.getElementById('sliderStatus');
+        let sliderInterval;
+
+        const savedSliderImages = JSON.parse(localStorage.getItem('sliderImages') || '[]');
+        if (savedSliderImages.length > 0) {
+            sliderImagesUrls.value = savedSliderImages.join('\n');
+            startSlider(savedSliderImages);
+        }
+
+        saveSliderImagesBtn.addEventListener('click', () => {
+            const urlsText = sliderImagesUrls.value.trim();
+            if (urlsText) {
+                const urls = urlsText.split('\n').map(url => url.trim()).filter(url => url.length > 0);
+                if (urls.length > 0) {
+                    localStorage.setItem('sliderImages', JSON.stringify(urls));
+                    sliderStatus.textContent = `¡Guardado! ${urls.length} imagen(es) se cambiarán cada 1 minuto.`;
+                    startSlider(urls);
+                } else {
+                    sliderStatus.textContent = 'Por favor ingresa URLs válidas.';
+                }
+            } else {
+                sliderStatus.textContent = 'Por favor ingresa al menos una URL de imagen.';
+            }
+        });
+
+        function startSlider(images) {
+            if (sliderInterval) {
+                clearInterval(sliderInterval);
+            }
+            
+            let currentIndex = 0;
+            const heroSection = document.querySelector('.hero');
+            
+            if (heroSection && images.length > 0) {
+                heroSection.style.background = `linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('${images[0]}') center/cover no-repeat`;
+                
+                sliderInterval = setInterval(() => {
+                    currentIndex = (currentIndex + 1) % images.length;
+                    heroSection.style.background = `linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('${images[currentIndex]}') center/cover no-repeat`;
+                }, 60000);
+            }
+        }
+
+        // VENTANA EMERGENTE DE BIENVENIDA
+        const welcomeOverlay = document.getElementById('welcomeOverlay');
+        const welcomeClose = document.getElementById('welcomeClose');
+
+        setTimeout(() => {
+            welcomeOverlay.classList.add('active');
+        }, 1000);
+
+        welcomeClose.addEventListener('click', () => {
+            welcomeOverlay.classList.remove('active');
+        });
+
+        welcomeOverlay.addEventListener('click', (e) => {
+            if (e.target === welcomeOverlay) {
+                welcomeOverlay.classList.remove('active');
+            }
+        });
+
+        // REDES SOCIALES Y CONTACTO
+        const saveContactInfoBtn = document.getElementById('saveContactInfo');
+        const contactStatus = document.getElementById('contactStatus');
+
+        function updateWhatsappLinks(whatsapp) {
+            if (!whatsapp) return;
+            const links = document.querySelectorAll('a[href^="https://wa.me/"]');
+            links.forEach(link => {
+                const baseUrl = `https://wa.me/${whatsapp}`;
+                if (link.href.includes('text=')) {
+                    const textMatch = link.href.match(/text=.+$/);
+                    link.href = textMatch ? `${baseUrl}?${textMatch[0]}` : baseUrl;
+                } else {
+                    link.href = baseUrl;
+                }
+            });
+        }
+
+        function loadContactInfo() {
+            const saved = JSON.parse(localStorage.getItem('contactInfo') || '{}');
+            if (saved.whatsapp) {
+                document.getElementById('adminWhatsapp').value = saved.whatsapp;
+                updateWhatsappLinks(saved.whatsapp);
+            }
+            if (saved.phone) {
+                document.getElementById('adminPhone').value = saved.phone;
+                const phoneEls = document.querySelectorAll('.contact-item .fa-phone');
+                phoneEls.forEach(el => el.nextElementSibling.textContent = saved.phone);
+            }
+            if (saved.email) {
+                document.getElementById('adminEmail').value = saved.email;
+                const emailEls = document.querySelectorAll('.contact-item .fa-envelope');
+                emailEls.forEach(el => el.nextElementSibling.textContent = saved.email);
+            }
+            if (saved.address) {
+                document.getElementById('adminAddress').value = saved.address;
+                const addrEls = document.querySelectorAll('.contact-item .fa-map-marker-alt');
+                addrEls.forEach(el => el.nextElementSibling.textContent = saved.address);
+            }
+            if (saved.facebook) {
+                document.getElementById('adminFacebook').value = saved.facebook;
+                const fbLink = document.querySelector('.footer-social a:nth-child(2)');
+                if (fbLink) fbLink.href = saved.facebook;
+            }
+            if (saved.instagram) {
+                document.getElementById('adminInstagram').value = saved.instagram;
+                const igLink = document.querySelector('.footer-social a:nth-child(3)');
+                if (igLink) igLink.href = saved.instagram;
+            }
+        }
+
+        saveContactInfoBtn.addEventListener('click', () => {
+            const data = {
+                whatsapp: document.getElementById('adminWhatsapp').value.trim(),
+                phone: document.getElementById('adminPhone').value.trim(),
+                email: document.getElementById('adminEmail').value.trim(),
+                address: document.getElementById('adminAddress').value.trim(),
+                facebook: document.getElementById('adminFacebook').value.trim(),
+                instagram: document.getElementById('adminInstagram').value.trim()
+            };
+            localStorage.setItem('contactInfo', JSON.stringify(data));
+            if (data.whatsapp) updateWhatsappLinks(data.whatsapp);
+            if (data.phone) {
+                const phoneEls = document.querySelectorAll('.contact-item .fa-phone');
+                phoneEls.forEach(el => el.nextElementSibling.textContent = data.phone);
+            }
+            if (data.email) {
+                const emailEls = document.querySelectorAll('.contact-item .fa-envelope');
+                emailEls.forEach(el => el.nextElementSibling.textContent = data.email);
+            }
+            if (data.address) {
+                const addrEls = document.querySelectorAll('.contact-item .fa-map-marker-alt');
+                addrEls.forEach(el => el.nextElementSibling.textContent = data.address);
+            }
+            if (data.facebook) {
+                const fbLink = document.querySelector('.footer-social a:nth-child(2)');
+                if (fbLink) fbLink.href = data.facebook;
+            }
+            if (data.instagram) {
+                const igLink = document.querySelector('.footer-social a:nth-child(3)');
+                if (igLink) igLink.href = data.instagram;
+            }
+            contactStatus.textContent = '¡Contacto actualizado!';
+            setTimeout(() => contactStatus.textContent = '', 3000);
+        });
+
+        loadContactInfo();
+
+        // HORARIOS
+        const saveHoursBtn = document.getElementById('saveHours');
+        const hoursStatus = document.getElementById('hoursStatus');
+
+        function loadHours() {
+            const saved = JSON.parse(localStorage.getItem('businessHours') || '{}');
+            if (saved.weekday) {
+                document.getElementById('adminHoursWeekday').value = saved.weekday;
+                const items = document.querySelectorAll('.schedule-item');
+                if (items[0]) items[0].querySelectorAll('span')[1].textContent = saved.weekday;
+            }
+            if (saved.saturday) {
+                document.getElementById('adminHoursSaturday').value = saved.saturday;
+                const items = document.querySelectorAll('.schedule-item');
+                if (items[1]) items[1].querySelectorAll('span')[1].textContent = saved.saturday;
+            }
+            if (saved.sunday) {
+                document.getElementById('adminHoursSunday').value = saved.sunday;
+                const items = document.querySelectorAll('.schedule-item');
+                if (items[2]) items[2].querySelectorAll('span')[1].textContent = saved.sunday;
+            }
+        }
+
+        saveHoursBtn.addEventListener('click', () => {
+            const data = {
+                weekday: document.getElementById('adminHoursWeekday').value.trim(),
+                saturday: document.getElementById('adminHoursSaturday').value.trim(),
+                sunday: document.getElementById('adminHoursSunday').value.trim()
+            };
+            localStorage.setItem('businessHours', JSON.stringify(data));
+            const items = document.querySelectorAll('.schedule-item');
+            if (data.weekday && items[0]) items[0].querySelectorAll('span')[1].textContent = data.weekday;
+            if (data.saturday && items[1]) items[1].querySelectorAll('span')[1].textContent = data.saturday;
+            if (data.sunday && items[2]) items[2].querySelectorAll('span')[1].textContent = data.sunday;
+            hoursStatus.textContent = '¡Horarios actualizados!';
+            setTimeout(() => hoursStatus.textContent = '', 3000);
+        });
+
+        loadHours();
+
+        // SISTEMA DE COLORES
+        const saveColorsBtn = document.getElementById('saveColors');
+        const resetColorsBtn = document.getElementById('resetColors');
+        const colorStatusEl = document.getElementById('colorStatus');
+        
+        const defaultColors = {
+            primary: '#1B5E20',
+            secondary: '#FFD54F',
+            button: '#25D366'
+        };
+        
+        function applyColorsFunc(colors) {
+            document.documentElement.style.setProperty('--primary-color', colors.primary);
+            document.documentElement.style.setProperty('--secondary-color', colors.secondary);
+            document.documentElement.style.setProperty('--button-color', colors.button);
+            
+            const primaryElements = document.querySelectorAll('.section-title, .section-tag, .about-card h3, .product-card h3, .wholesaler-card h3, .footer-logo span, .footer-section h4, .comments-form h3');
+            primaryElements.forEach(el => el.style.color = colors.primary);
+            
+            const primaryBgElements = document.querySelectorAll('.product-badge, .section-tag');
+            primaryBgElements.forEach(el => el.style.backgroundColor = colors.primary);
+            
+            const buttons = document.querySelectorAll('.btn-primary, .btn-product, .comment-submit-btn, .admin-btn, .welcome-btn, .float-whatsapp');
+            buttons.forEach(el => el.style.backgroundColor = colors.button);
+            
+            const secondaryElements = document.querySelectorAll('.hero-title, .product-price .price-value');
+            secondaryElements.forEach(el => el.style.color = colors.secondary);
+        }
+        
+        function loadColorsFunc() {
+            const saved = JSON.parse(localStorage.getItem('pageColors') || 'null');
+            if (saved) {
+                document.getElementById('primaryColor').value = saved.primary;
+                document.getElementById('secondaryColor').value = saved.secondary;
+                document.getElementById('buttonColor').value = saved.button;
+                applyColorsFunc(saved);
+            }
+        }
+        
+        saveColorsBtn.addEventListener('click', () => {
+            const colors = {
+                primary: document.getElementById('primaryColor').value,
+                secondary: document.getElementById('secondaryColor').value,
+                button: document.getElementById('buttonColor').value
+            };
+            
+            localStorage.setItem('pageColors', JSON.stringify(colors));
+            applyColorsFunc(colors);
+            colorStatusEl.textContent = 'Colores aplicados correctamente!';
+            setTimeout(() => colorStatusEl.textContent = '', 3000);
+        });
+        
+        resetColorsBtn.addEventListener('click', () => {
+            localStorage.removeItem('pageColors');
+            document.getElementById('primaryColor').value = defaultColors.primary;
+            document.getElementById('secondaryColor').value = defaultColors.secondary;
+            document.getElementById('buttonColor').value = defaultColors.button;
+            applyColorsFunc(defaultColors);
+            colorStatusEl.textContent = 'Colores restablecidos!';
+            setTimeout(() => colorStatusEl.textContent = '', 3000);
+        });
+        
+        loadColorsFunc();
+
+        // SISTEMA DE CUPONES
+        const saveCouponBtn = document.getElementById('saveCoupon');
+        const couponsListEl = document.getElementById('couponsList');
+        const couponStatusEl = document.getElementById('couponStatus');
+        
+        function loadCoupons() {
+            const coupons = JSON.parse(localStorage.getItem('coupons') || '[]');
+            couponsListEl.innerHTML = '';
+            
+            if (coupons.length === 0) {
+                couponsListEl.innerHTML = '<p style="font-size: 0.85rem; color: #888;">No hay cupones creados</p>';
+                return;
+            }
+            
+            coupons.forEach((coupon, index) => {
+                const couponItem = document.createElement('div');
+                couponItem.style.cssText = 'background: #f5f5f5; padding: 8px; margin-bottom: 8px; border-radius: 5px; display: flex; justify-content: space-between; align-items: center;';
+                couponItem.innerHTML = `
+                    <div>
+                        <strong>${coupon.code}</strong> - ${coupon.discount}% 
+                        <br><small style="color: #666;">${coupon.description}</small>
+                    </div>
+                    <button onclick="deleteCouponAdmin(${index})" style="background: #ff5252; color: white; border: none; padding: 4px 8px; border-radius: 3px; cursor: pointer; font-size: 0.75rem;">X</button>
+                `;
+                couponsListEl.appendChild(couponItem);
+            });
+        }
+        
+        saveCouponBtn.addEventListener('click', () => {
+            const code = document.getElementById('couponCode').value.trim().toUpperCase();
+            const discount = parseInt(document.getElementById('couponDiscount').value);
+            const description = document.getElementById('couponDescription').value.trim();
+            
+            if (code && discount && discount > 0 && discount <= 100) {
+                const coupons = JSON.parse(localStorage.getItem('coupons') || '[]');
+                coupons.push({ code, discount, description });
+                localStorage.setItem('coupons', JSON.stringify(coupons));
+                
+                document.getElementById('couponCode').value = '';
+                document.getElementById('couponDiscount').value = '';
+                document.getElementById('couponDescription').value = '';
+                
+                loadCoupons();
+                couponStatusEl.textContent = 'Cupón creado exitosamente!';
+                setTimeout(() => couponStatusEl.textContent = '', 3000);
+            } else {
+                alert('Por favor ingresa un código válido y un porcentaje (1-100)');
+            }
+        });
+        
+        window.deleteCouponAdmin = function(index) {
+            if (confirm('¿Eliminar este cupón?')) {
+                const coupons = JSON.parse(localStorage.getItem('coupons') || '[]');
+                coupons.splice(index, 1);
+                localStorage.setItem('coupons', JSON.stringify(coupons));
+                loadCoupons();
+            }
+        };
+        
+        loadCoupons();
+
+        // SISTEMA DE VIDEO
+        const saveVideoBtn = document.getElementById('saveVideo');
+        const removeVideoBtn = document.getElementById('removeVideo');
+        const videoUrlInput = document.getElementById('videoUrl');
+        const videoStatusEl = document.getElementById('videoStatus');
+        const videoSection = document.getElementById('videoSection');
+        const videoFrame = document.getElementById('videoFrame');
+
+        function getYouTubeEmbedUrl(url) {
+            // Convert YouTube URL to embed URL
+            let videoId = '';
+            
+            // Handle different YouTube URL formats
+            const patterns = [
+                /(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/)([^&\n?#]+)/,
+                /^([a-zA-Z0-9_-]{11})$/
+            ];
+            
+            for (let pattern of patterns) {
+                const match = url.match(pattern);
+                if (match && match[1]) {
+                    videoId = match[1];
+                    break;
+                }
+            }
+            
+            if (videoId) {
+                return `https://www.youtube.com/embed/${videoId}?autoplay=0`;
+            }
+            return null;
+        }
+
+        function loadVideo() {
+            const savedVideoUrl = localStorage.getItem('videoUrl');
+            if (savedVideoUrl) {
+                videoUrlInput.value = savedVideoUrl;
+                const embedUrl = getYouTubeEmbedUrl(savedVideoUrl);
+                if (embedUrl) {
+                    videoFrame.src = embedUrl;
+                    videoSection.style.display = 'block';
+                }
+            }
+        }
+
+        saveVideoBtn.addEventListener('click', () => {
+            const videoUrl = videoUrlInput.value.trim();
+            if (videoUrl) {
+                const embedUrl = getYouTubeEmbedUrl(videoUrl);
+                if (embedUrl) {
+                    localStorage.setItem('videoUrl', videoUrl);
+                    videoFrame.src = embedUrl;
+                    videoSection.style.display = 'block';
+                    videoStatusEl.textContent = 'Video agregado correctamente!';
+                    setTimeout(() => videoStatusEl.textContent = '', 3000);
+                } else {
+                    alert('URL de YouTube inválida. Usa una URL de YouTube válida.');
+                }
+            } else {
+                alert('Por favor ingresa una URL de video');
+            }
+        });
+
+        removeVideoBtn.addEventListener('click', () => {
+            localStorage.removeItem('videoUrl');
+            videoUrlInput.value = '';
+            videoFrame.src = '';
+            videoSection.style.display = 'none';
+            videoStatusEl.textContent = 'Video eliminado';
+            setTimeout(() => videoStatusEl.textContent = '', 3000);
+        });
+
+        loadVideo();
+    </script>
+</body>
+</html>
